@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A photo gallery optimized with caching, minification and lazy loading.">
+  <title>Colour Gallery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1>Colour Gallery</h1>
+    <p>Optimized with caching, minified files and lazy-loaded images</p>
+  </header>
+
+  <main class="gallery">
+    <!-- First image is visible straight away, so it loads normally -->
+    <figure>
+      <img src="images/photo1.jpg" width="600" height="400" alt="Orange to purple gradient with soft circles" fetchpriority="high">
+      <figcaption>Sunset</figcaption>
+    </figure>
+
+    <!-- The rest load only when the visitor scrolls near them -->
+    <figure>
+      <img src="images/photo2.jpg" width="600" height="400" alt="Teal to blue gradient with soft circles" loading="lazy" decoding="async">
+      <figcaption>Lagoon</figcaption>
+    </figure>
+    <figure>
+      <img src="images/photo3.jpg" width="600" height="400" alt="Yellow to pink gradient with soft circles" loading="lazy" decoding="async">
+      <figcaption>Mango</figcaption>
+    </figure>
+    <figure>
+      <img src="images/photo4.jpg" width="600" height="400" alt="Light blue to navy gradient with soft circles" loading="lazy" decoding="async">
+      <figcaption>Evening Sky</figcaption>
+    </figure>
+    <figure>
+      <img src="images/photo5.jpg" width="600" height="400" alt="Green gradient with soft circles" loading="lazy" decoding="async">
+      <figcaption>Forest</figcaption>
+    </figure>
+    <figure>
+      <img src="images/photo6.jpg" width="600" height="400" alt="Pink to violet gradient with soft circles" loading="lazy" decoding="async">
+      <figcaption>Blossom</figcaption>
+    </figure>
+    <figure>
+      <img src="images/photo7.jpg" width="600" height="400" alt="Red to gold gradient with soft circles" loading="lazy" decoding="async">
+      <figcaption>Ember</figcaption>
+    </figure>
+    <figure>
+      <img src="images/photo8.jpg" width="600" height="400" alt="Deep teal to mint gradient with soft circles" loading="lazy" decoding="async">
+      <figcaption>Reef</figcaption>
+    </figure>
+    <figure>
+      <img src="images/photo9.jpg" width="600" height="400" alt="Violet to pink gradient with soft circles" loading="lazy" decoding="async">
+      <figcaption>Orchid</figcaption>
+    </figure>
+    <figure>
+      <img src="images/photo10.jpg" width="600" height="400" alt="Amber to blue gradient with soft circles" loading="lazy" decoding="async">
+      <figcaption>Amber Sea</figcaption>
+    </figure>
+    <figure>
+      <img src="images/photo11.jpg" width="600" height="400" alt="Green to lime gradient with soft circles" loading="lazy" decoding="async">
+      <figcaption>Meadow</figcaption>
+    </figure>
+    <figure>
+      <img src="images/photo12.jpg" width="600" height="400" alt="Grey blue to white gradient with soft circles" loading="lazy" decoding="async">
+      <figcaption>Mist</figcaption>
+    </figure>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="year"></span> Colour Gallery</p>
+    <button id="top-btn" type="button">Back to top</button>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

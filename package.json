@@ -1,0 +1,12 @@
+{
+  "name": "optimize-website",
+  "version": "1.0.0",
+  "description": "Caching, minification and lazy loading demo",
+  "scripts": {
+    "build": "node build.js",
+    "start": "node server.js"
+  },
+  "devDependencies": {
+    "esbuild": "^0.23.0"
+  }
+}

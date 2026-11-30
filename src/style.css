@@ -1,0 +1,74 @@
+/* ===== Base styles ===== */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f3f4f6;
+  color: #1f2937;
+}
+
+/* ===== Header ===== */
+.site-header {
+  background-color: #1f2937;
+  color: #ffffff;
+  text-align: center;
+  padding: 32px 16px;
+}
+
+.site-header h1 {
+  margin: 0 0 6px 0;
+}
+
+/* ===== Gallery ===== */
+.gallery {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 24px 16px;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+}
+
+.gallery figure {
+  margin: 0;
+  background-color: #ffffff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+}
+
+.gallery img {
+  display: block;
+  width: 100%;
+  height: auto;
+  opacity: 0;                 /* hidden until it has loaded */
+  transition: opacity 0.5s ease;
+}
+
+.gallery img.loaded {
+  opacity: 1;
+}
+
+.gallery figcaption {
+  padding: 10px 14px;
+  font-weight: bold;
+}
+
+/* ===== Footer ===== */
+.site-footer {
+  text-align: center;
+  padding: 20px;
+  color: #6b7280;
+}
+
+.site-footer button {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 6px;
+  background-color: #2563eb;
+  color: #ffffff;
+  cursor: pointer;
+}
